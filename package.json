@@ -1,0 +1,20 @@
+{
+  "name": "gitbridge-ai",
+  "version": "1.0.0",
+  "description": "Autonomous GitHub-to-Slack event bridge built with Kiro spec-driven development",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test/webhook.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["github", "slack", "webhook", "ai", "kiro", "automation"],
+  "author": "Ramon Cortez",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rcortez056-spec/gitbridge-ai.git"
+  }
+}
