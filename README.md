@@ -56,7 +56,7 @@ No `npm install` needed — zero external dependencies.
 
 ### Configuration
 
-Set environment variables before running:
+Set environment variables before running (`.env.example` lists them):
 
 ```bash
 export PORT=3000
