@@ -4,6 +4,8 @@
 
 Built for **Kiroween 2026** — Frankenstein category.
 
+[Live demo (simulated, runs in the browser)](https://ramoncortezai-demos.vercel.app/gitbridge-demo.html)
+
 ---
 
 ## What It Does
